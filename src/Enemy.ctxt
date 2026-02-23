@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Enemy
+comment0.text=\r\n\ An\ enemy,\ the\ ship\ type,\ speed,\ projectile,\ size,\ hp,\ can\ be\ set\r\n
+comment1.params=pX\ pY\ size\ speed\ shipImage\ hp
+comment1.target=Enemy(int,\ int,\ int,\ int,\ java.lang.String,\ int)
+comment1.text=\r\n\ Enemy\ Constructor\r\n\r\n\ @param\ pX\ position\ X\r\n\ @param\ pY\ position\ Y\r\n\ @param\ size\ hitBox\ size\r\n\ @param\ speed\ speed\ of\ ship\r\n\ @param\ shipImage\ which\ image\ this\ ship\ uses\r\n\ @param\ hp\ hit\ points\r\n
+comment2.params=
+comment2.target=void\ show()
+comment2.text=\r\n\ displays\ the\ ship\r\n\r\n
+comment3.params=
+comment3.target=void\ hit()
+comment3.text=\r\n\ Handles\ being\ hit\ by\ a\ projectile\r\n\r\n
+comment4.params=
+comment4.target=void\ moveDown()
+comment4.text=\r\n\ Moves\ the\ ship\ down\r\n\r\n
+comment5.params=
+comment5.target=java.awt.Rectangle\ getHitBox()
+comment5.text=\r\n\ Returns\ a\ rectangle\ which\ represents\ the\ hitbox\ of\ the\ ship\r\n
+comment6.params=
+comment6.target=void\ update()
+comment6.text=\r\n\ Update\r\n\ moves\ the\ ship,\ fires,\ removes\ itself\ if\ out\ of\ bounds\r\n
+comment7.params=
+comment7.target=Img\ getImg()
+comment7.text=\r\n\ returns\ the\ image\ of\ the\ ship\r\n
+numComments=8

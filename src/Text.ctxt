@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Text
+comment0.text=\r\n\ Used\ for\ displaying\ text\r\n
+comment1.params=text\ pX\ pY
+comment1.target=Text(java.lang.String,\ int,\ int)
+comment1.text=\r\n\ Text\ Constructor\r\n\r\n\ @param\ text\ text\ displayed\r\n\ @param\ pX\ position\ X\r\n\ @param\ pY\ position\ Y\r\n
+comment2.params=size
+comment2.target=void\ setSize(int)
+comment2.text=\r\n\ Method\ setSize\r\n\r\n\ @param\ size\ desired\ size\ of\ the\ text\r\n
+comment3.params=
+comment3.target=void\ update()
+comment3.text=\r\n\ Method\ update\r\n\ Updates\ the\ text\ after\ a\ change\r\n
+comment4.params=
+comment4.target=void\ hide()
+comment4.text=\r\n\ Method\ hide\r\n\ Hides\ the\ text\r\n
+comment5.params=
+comment5.target=void\ show()
+comment5.text=\r\n\ Method\ show\r\n\ Shows\ the\ text\ after\ hiding\ it\r\n
+comment6.params=text
+comment6.target=void\ setText(java.lang.String)
+comment6.text=\r\n\ Method\ setText\r\n\ Changes\ the\ text\r\n\ @param\ text\ the\ desired\ text\r\n
+comment7.params=pX\ pY
+comment7.target=void\ setPos(int,\ int)
+comment7.text=\r\n\ Method\ setPos\r\n\ Sets\ the\ position\r\n\ @param\ pX\ position\ x\r\n\ @param\ pY\ position\ y\r\n
+numComments=8
